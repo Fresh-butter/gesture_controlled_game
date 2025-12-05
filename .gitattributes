@@ -1,0 +1,92 @@
+
+# ============================================
+# ROOT LEVEL .gitattributes
+# Git LFS configuration for entire 15_dominator069 repository
+# ============================================
+# This file configures which files should be stored using
+# Git Large File Storage (LFS) instead of regular Git.
+# 
+# Why use Git LFS?
+# - GitHub has a 100MB file size limit
+# - Large files slow down git operations
+# - LFS stores large files separately and tracks pointers
+# ============================================
+
+# ============================================
+# Native Libraries (Android)
+# ============================================
+*.so filter=lfs diff=lfs merge=lfs -text
+
+# ============================================
+# Machine Learning Models
+# ============================================
+# TensorFlow Lite models
+*.tflite filter=lfs diff=lfs merge=lfs -text
+
+# MediaPipe models
+*.task filter=lfs diff=lfs merge=lfs -text
+
+# Qualcomm QNN/SNPE models
+*.dlc filter=lfs diff=lfs merge=lfs -text
+
+# Model weights and binary data
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.npy filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.keras filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pb filter=lfs diff=lfs merge=lfs -text
+
+# ============================================
+# Android Archives
+# ============================================
+# Gradle wrapper jar (needed for builds)
+gradle-wrapper.jar filter=lfs diff=lfs merge=lfs -text
+
+# Android libraries (optional - uncomment if needed)
+# *.aar filter=lfs diff=lfs merge=lfs -text
+
+# APK/AAB releases (uncomment to track releases)
+# *.apk filter=lfs diff=lfs merge=lfs -text
+# *.aab filter=lfs diff=lfs merge=lfs -text
+
+# ============================================
+# Video Files (for Demos)
+# ============================================
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.mkv filter=lfs diff=lfs merge=lfs -text
+
+# ============================================
+# Large Data Files
+# ============================================
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text
+*.xlsx filter=lfs diff=lfs merge=lfs -text
+
+# ============================================
+# Text Files (NOT LFS - regular Git)
+# ============================================
+*.txt text
+*.md text
+*.gradle text
+*.properties text
+*.xml text
+*.kt text
+*.java text
+*.kts text
+*.py text
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# ============================================
+# Line ending normalization
+# ============================================
+# Ensure Linux scripts have LF endings
+*.sh text eol=lf
+gradlew text eol=lf
+
+# Ensure Windows scripts have CRLF endings
+*.bat text eol=crlf
+gradlew.bat text eol=crlf

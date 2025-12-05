@@ -1,0 +1,37 @@
+
+--- Loading and Analyzing Predictions ---
+
+Processing CPU (fp32)...
+  - Processing samples: .......................... Done.
+  - Found and processed 654 prediction files.
+
+Processing GPU (fp32)...
+  - Processing samples: .......................... Done.
+  - Found and processed 654 prediction files.
+
+Processing GPU (fp16)...
+  - Processing samples: .......................... Done.
+  - Found and processed 654 prediction files.
+
+Processing NPU (int8)...
+  - Processing samples: .......................... Done.
+  - Found and processed 654 prediction files.
+
+Processing NPU (w8a16)...
+  - Processing samples: .......................... Done.
+  - Found and processed 654 prediction files.
+
+--- Searching for Prediction Mismatches ---
+✅ No mismatches found. All models produced identical predictions.
+
+==================================================
+               Overall Accuracy Report
+==================================================
+Test Case                 | Accuracy (%)
+--------------------------------------------------
+CPU (fp32)                | 99.54%
+GPU (fp32)                | 99.54%
+GPU (fp16)                | 99.54%
+NPU (int8)                | 99.54%
+NPU (w8a16)               | 99.54%
+--------------------------------------------------

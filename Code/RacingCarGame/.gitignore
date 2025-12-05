@@ -1,0 +1,114 @@
+# ============================================
+# ANDROID PROJECT .gitignore
+# Specific to Code/RacingCarGame/
+# ============================================
+
+# ============================================
+# Built application files
+# ============================================
+*.apk
+*.ap_
+*.aab
+
+# ============================================
+# Dalvik VM / Java
+# ============================================
+*.dex
+*.class
+
+# ============================================
+# Generated files
+# ============================================
+bin/
+gen/
+out/
+
+# ============================================
+# Gradle files
+# ============================================
+.gradle/
+build/
+local.properties
+
+# BUT keep Gradle Wrapper (needed for builds)
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ============================================
+# IntelliJ IDEA / Android Studio
+# ============================================
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/jarRepositories.xml
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+vcs.xml
+
+# ============================================
+# Android Studio
+# ============================================
+.navigation/
+captures/
+.externalNativeBuild
+.cxx/
+
+# ============================================
+# Proguard
+# ============================================
+proguard/
+
+# ============================================
+# Keystore files (security sensitive!)
+# ============================================
+# Uncomment these if you don't want to track keystores
+#*.jks
+#*.keystore
+
+# ============================================
+# Lint
+# ============================================
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# ============================================
+# Profiling
+# ============================================
+*.hprof
+
+# ============================================
+# Google Services (if using Firebase)
+# ============================================
+# Uncomment if you want to ignore this file
+# google-services.json
+
+# ============================================
+# Fastlane
+# ============================================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# ============================================
+# Freeline
+# ============================================
+freeline.zip
+freeline/
+freeline_project_description.json
+
+# ============================================
+# IMPORTANT: Assets and native libs are TRACKED!
+# These directories contain ML models and .so files
+# managed by Git LFS (see root .gitattributes)
+# ============================================
+# app/src/main/assets/      ← Git LFS tracks *.tflite, *.task, *.bin
+# app/src/main/jniLibs/     ← Git LFS tracks *.so

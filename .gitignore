@@ -1,0 +1,78 @@
+# ============================================
+# ROOT LEVEL .gitignore
+# Common patterns for entire 15_dominator069 repository
+# ============================================
+
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+.env
+.venv
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================================
+# Jupyter / Data Science
+# ============================================
+.ipynb_checkpoints/
+*.h5  # Large model files (should use Git LFS if needed)
+*.keras  # Keras model files
+
+# ============================================
+# Operating System
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# ============================================
+# IDEs and Editors
+# ============================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# ============================================
+# Logs and Temporary Files
+# ============================================
+*.log
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# ============================================
+# Build outputs (general)
+# ============================================
+build/
+dist/
+*.out
+
+# ============================================
+# Note: Android-specific patterns are in Code/*/. gitignore
+# Note: Git LFS patterns are in root .gitattributes
+# ============================================
